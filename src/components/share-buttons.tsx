@@ -33,50 +33,53 @@ export function ShareButtons({ metadata }: ShareButtonsProps) {
 
   return (
     <div className="w-full max-w-2xl mx-auto">
-      <div className="flex items-center justify-center gap-3 p-4 bg-muted/30 rounded-lg">
-        <span className="text-sm font-medium text-muted-foreground mr-2">Share:</span>
+      <div className="flex items-center justify-center gap-3 p-6 bg-white/60 backdrop-blur-sm rounded-xl border border-gray-100 shadow-sm">
+        <span className="text-sm font-semibold text-gray-700 mr-3">Share:</span>
         
         <Button
           variant="outline"
           size="sm"
           onClick={() => handleShare('twitter')}
-          className="hover:bg-blue-50 hover:border-blue-200 hover:text-blue-600 transition-colors"
+          className="hover:bg-blue-50 hover:border-blue-300 hover:text-blue-600 transition-all duration-200 border-gray-200 bg-white/80"
         >
-          <Twitter className="w-4 h-4" />
+          <Twitter className="w-4 h-4 mr-2" />
+          Twitter
         </Button>
         
         <Button
           variant="outline"
           size="sm"
           onClick={() => handleShare('facebook')}
-          className="hover:bg-blue-50 hover:border-blue-200 hover:text-blue-600 transition-colors"
+          className="hover:bg-blue-50 hover:border-blue-300 hover:text-blue-600 transition-all duration-200 border-gray-200 bg-white/80"
         >
-          <Facebook className="w-4 h-4" />
+          <Facebook className="w-4 h-4 mr-2" />
+          Facebook
         </Button>
         
         <Button
           variant="outline"
           size="sm"
           onClick={() => handleShare('linkedin')}
-          className="hover:bg-blue-50 hover:border-blue-200 hover:text-blue-600 transition-colors"
+          className="hover:bg-blue-50 hover:border-blue-300 hover:text-blue-600 transition-all duration-200 border-gray-200 bg-white/80"
         >
-          <Linkedin className="w-4 h-4" />
+          <Linkedin className="w-4 h-4 mr-2" />
+          LinkedIn
         </Button>
         
         <Button
           variant="outline"
           size="sm"
           onClick={handleCopyUrl}
-          className="hover:bg-green-50 hover:border-green-200 hover:text-green-600 transition-colors"
+          className="hover:bg-green-50 hover:border-green-300 hover:text-green-600 transition-all duration-200 border-gray-200 bg-white/80"
         >
           {copied ? (
             <>
-              <Check className="w-4 h-4 mr-1" />
+              <Check className="w-4 h-4 mr-2" />
               Copied!
             </>
           ) : (
             <>
-              <Copy className="w-4 h-4 mr-1" />
+              <Copy className="w-4 h-4 mr-2" />
               Copy URL
             </>
           )}
